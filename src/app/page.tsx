@@ -101,7 +101,7 @@ const projects: Project[] = [
       "XGBoost",
       "Socket.IO",
     ],
-    githubUrl: "https://github.com/dulan08",
+    githubUrl: "https://github.com/DulanKavindu",
   },
   {
     title: "Full-Stack E-Commerce Platform",
@@ -117,7 +117,7 @@ const projects: Project[] = [
       "Integrated payment workflow and responsive Tailwind UI",
     ],
     tech: ["Next.js", "React", "TypeScript", "Node.js", "PostgreSQL", "Prisma", "Tailwind CSS"],
-    githubUrl: "https://github.com/dulan08",
+    githubUrl: "https://github.com/DulanKavindu",
   },
   {
     title: "Real-Time Face Recognition Attendance System",
@@ -132,7 +132,7 @@ const projects: Project[] = [
       "Exportable attendance summaries for administrative review",
     ],
     tech: ["Python", "OpenCV", "NumPy", "Pandas"],
-    githubUrl: "https://github.com/dulan08",
+    githubUrl: "https://github.com/DulanKavindu",
   },
   {
     title: "BAKEMASTER — Bakery POS Web Application",
@@ -147,7 +147,7 @@ const projects: Project[] = [
       "Clean, responsive cashier interface optimized for daily operations",
     ],
     tech: ["React", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
-    githubUrl: "https://github.com/dulan08",
+    githubUrl: "https://github.com/DulanKavindu",
   },
 ];
 
@@ -224,13 +224,28 @@ export default function PortfolioPage() {
               Contact
             </a>
           </nav>
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1.5">
             <Button variant="ghost" size="icon" asChild className="text-zinc-400 hover:text-white">
-              <a href="https://github.com/dulan08" target="_blank" rel="noreferrer" aria-label="GitHub">
+              <a
+                href="https://github.com/DulanKavindu"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="GitHub"
+              >
                 <GithubIcon className="h-5 w-5" />
               </a>
             </Button>
-            <Button size="sm" asChild className="bg-white text-zinc-950 hover:bg-zinc-200">
+            <Button variant="ghost" size="icon" asChild className="text-zinc-400 hover:text-white">
+              <a
+                href="https://www.linkedin.com/in/kgdk-gunasekara-708a7a408/"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="LinkedIn"
+              >
+                <LinkedinIcon className="h-5 w-5" />
+              </a>
+            </Button>
+            <Button size="sm" asChild className="ml-1 bg-white text-zinc-950 hover:bg-zinc-200">
               <a href="#contact">Hire Me</a>
             </Button>
           </div>
@@ -261,7 +276,7 @@ export default function PortfolioPage() {
               apps, Python ML pipelines, and ESP32 IoT systems.
             </p>
 
-            <div className="flex flex-wrap items-center gap-4 pt-2">
+            <div className="flex flex-wrap items-center gap-3 pt-2">
               <Button size="lg" asChild className="bg-white text-zinc-950 hover:bg-zinc-200">
                 <a href="#projects">View Projects</a>
               </Button>
@@ -271,9 +286,24 @@ export default function PortfolioPage() {
                 asChild
                 className="border-zinc-800 bg-zinc-900/50 text-zinc-200 hover:bg-zinc-800 hover:text-white"
               >
-                <a href="https://github.com/dulan08" target="_blank" rel="noreferrer">
+                <a href="https://github.com/DulanKavindu" target="_blank" rel="noreferrer">
                   <GithubIcon className="mr-2 h-4 w-4" />
-                  GitHub Profile
+                  GitHub
+                </a>
+              </Button>
+              <Button
+                size="lg"
+                variant="outline"
+                asChild
+                className="border-zinc-800 bg-zinc-900/50 text-zinc-200 hover:bg-zinc-800 hover:text-white"
+              >
+                <a
+                  href="https://www.linkedin.com/in/kgdk-gunasekara-708a7a408/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <LinkedinIcon className="mr-2 h-4 w-4" />
+                  LinkedIn
                 </a>
               </Button>
             </div>
@@ -298,17 +328,26 @@ export default function PortfolioPage() {
           </div>
 
           <Tabs defaultValue="fullstack" className="w-full">
-            <TabsList className="grid w-full max-w-md grid-cols-3 bg-zinc-900 border border-zinc-800">
-              <TabsTrigger value="fullstack" className="data-[state=active]:bg-zinc-800 data-[state=active]:text-white">
-                <Code2 className="mr-2 h-4 w-4 hidden sm:inline" />
+            <TabsList className="grid w-full max-w-md grid-cols-3 border border-zinc-800 bg-zinc-900">
+              <TabsTrigger
+                value="fullstack"
+                className="data-[state=active]:bg-zinc-800 data-[state=active]:text-white"
+              >
+                <Code2 className="mr-2 hidden h-4 w-4 sm:inline" />
                 Full-Stack
               </TabsTrigger>
-              <TabsTrigger value="ai_iot" className="data-[state=active]:bg-zinc-800 data-[state=active]:text-white">
-                <Cpu className="mr-2 h-4 w-4 hidden sm:inline" />
+              <TabsTrigger
+                value="ai_iot"
+                className="data-[state=active]:bg-zinc-800 data-[state=active]:text-white"
+              >
+                <Cpu className="mr-2 hidden h-4 w-4 sm:inline" />
                 AI & IoT
               </TabsTrigger>
-              <TabsTrigger value="cloud" className="data-[state=active]:bg-zinc-800 data-[state=active]:text-white">
-                <Server className="mr-2 h-4 w-4 hidden sm:inline" />
+              <TabsTrigger
+                value="cloud"
+                className="data-[state=active]:bg-zinc-800 data-[state=active]:text-white"
+              >
+                <Server className="mr-2 hidden h-4 w-4 sm:inline" />
                 Cloud & DevOps
               </TabsTrigger>
             </TabsList>
@@ -326,7 +365,7 @@ export default function PortfolioPage() {
                     <Badge
                       key={skill}
                       variant="secondary"
-                      className="bg-zinc-800 text-zinc-200 hover:bg-zinc-700 px-3 py-1 text-sm"
+                      className="bg-zinc-800 px-3 py-1 text-sm text-zinc-200 hover:bg-zinc-700"
                     >
                       {skill}
                     </Badge>
@@ -338,7 +377,9 @@ export default function PortfolioPage() {
             <TabsContent value="ai_iot" className="mt-6">
               <Card className="border-zinc-800 bg-zinc-900/40">
                 <CardHeader>
-                  <CardTitle className="text-lg text-white">Machine Learning & Embedded Systems</CardTitle>
+                  <CardTitle className="text-lg text-white">
+                    Machine Learning & Embedded Systems
+                  </CardTitle>
                   <CardDescription className="text-zinc-400">
                     Computer vision, predictive models, and real-time microcontroller telemetry.
                   </CardDescription>
@@ -348,7 +389,7 @@ export default function PortfolioPage() {
                     <Badge
                       key={skill}
                       variant="secondary"
-                      className="bg-zinc-800 text-zinc-200 hover:bg-zinc-700 px-3 py-1 text-sm"
+                      className="bg-zinc-800 px-3 py-1 text-sm text-zinc-200 hover:bg-zinc-700"
                     >
                       {skill}
                     </Badge>
@@ -370,7 +411,7 @@ export default function PortfolioPage() {
                     <Badge
                       key={skill}
                       variant="secondary"
-                      className="bg-zinc-800 text-zinc-200 hover:bg-zinc-700 px-3 py-1 text-sm"
+                      className="bg-zinc-800 px-3 py-1 text-sm text-zinc-200 hover:bg-zinc-700"
                     >
                       {skill}
                     </Badge>
@@ -406,7 +447,7 @@ export default function PortfolioPage() {
                     </Badge>
                   </div>
                   <CardTitle className="text-xl text-white">{project.title}</CardTitle>
-                  <CardDescription className="pt-2 text-zinc-400 leading-relaxed">
+                  <CardDescription className="pt-2 leading-relaxed text-zinc-400">
                     {project.shortDescription}
                   </CardDescription>
                 </CardHeader>
@@ -417,7 +458,7 @@ export default function PortfolioPage() {
                       <Badge
                         key={item}
                         variant="secondary"
-                        className="bg-zinc-800/80 text-zinc-300 text-xs"
+                        className="bg-zinc-800/80 text-xs text-zinc-300"
                       >
                         {item}
                       </Badge>
@@ -552,29 +593,32 @@ export default function PortfolioPage() {
                 Feel free to reach out via the form or connect directly on GitHub and LinkedIn.
               </p>
 
-              <div className="mt-6 space-y-3 text-sm text-zinc-300">
+              <div className="mt-6 space-y-3.5 text-sm text-zinc-300">
                 <a
-                  href="https://github.com/dulan08"
+                  href="https://github.com/DulanKavindu"
                   target="_blank"
                   rel="noreferrer"
                   className="flex items-center gap-3 transition hover:text-white"
                 >
                   <GithubIcon className="h-5 w-5 text-zinc-400" />
-                  <span>github.com/dulan08</span>
+                  <span>github.com/DulanKavindu</span>
                 </a>
                 <a
-                  href="https://linkedin.com"
+                  href="https://www.linkedin.com/in/kgdk-gunasekara-708a7a408/"
                   target="_blank"
                   rel="noreferrer"
                   className="flex items-center gap-3 transition hover:text-white"
                 >
                   <LinkedinIcon className="h-5 w-5 text-zinc-400" />
-                  <span>LinkedIn Profile</span>
+                  <span>linkedin.com/in/kgdk-gunasekara-708a7a408</span>
                 </a>
-                <div className="flex items-center gap-3">
+                <a
+                  href="mailto:gunasekarakgdk@gmail.com"
+                  className="flex items-center gap-3 transition hover:text-white"
+                >
                   <Mail className="h-5 w-5 text-zinc-400" />
-                  <span>dulan.dev@example.com</span>
-                </div>
+                  <span>gunasekarakgdk@gmail.com</span>
+                </a>
               </div>
             </div>
 
