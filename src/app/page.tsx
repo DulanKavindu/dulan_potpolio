@@ -13,7 +13,7 @@ import {
   CheckCircle2,
   MapPin,
 } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
 import {
   Card,
   CardContent,
@@ -35,6 +35,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Separator } from "@/components/ui/separator";
+import { cn } from "@/lib/utils";
 
 function GithubIcon({ className }: { className?: string }) {
   return (
@@ -225,29 +226,39 @@ export default function PortfolioPage() {
             </a>
           </nav>
           <div className="flex items-center gap-1.5">
-            <Button variant="ghost" size="icon" asChild className="text-zinc-400 hover:text-white">
-              <a
-                href="https://github.com/DulanKavindu"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="GitHub"
-              >
-                <GithubIcon className="h-5 w-5" />
-              </a>
-            </Button>
-            <Button variant="ghost" size="icon" asChild className="text-zinc-400 hover:text-white">
-              <a
-                href="https://www.linkedin.com/in/kgdk-gunasekara-708a7a408/"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="LinkedIn"
-              >
-                <LinkedinIcon className="h-5 w-5" />
-              </a>
-            </Button>
-            <Button size="sm" asChild className="ml-1 bg-white text-zinc-950 hover:bg-zinc-200">
-              <a href="#contact">Hire Me</a>
-            </Button>
+            <a
+              href="https://github.com/DulanKavindu"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="GitHub"
+              className={cn(
+                buttonVariants({ variant: "ghost", size: "icon" }),
+                "text-zinc-400 hover:text-white"
+              )}
+            >
+              <GithubIcon className="h-5 w-5" />
+            </a>
+            <a
+              href="https://www.linkedin.com/in/kgdk-gunasekara-708a7a408/"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn"
+              className={cn(
+                buttonVariants({ variant: "ghost", size: "icon" }),
+                "text-zinc-400 hover:text-white"
+              )}
+            >
+              <LinkedinIcon className="h-5 w-5" />
+            </a>
+            <a
+              href="#contact"
+              className={cn(
+                buttonVariants({ size: "sm" }),
+                "ml-1 bg-white text-zinc-950 hover:bg-zinc-200"
+              )}
+            >
+              Hire Me
+            </a>
           </div>
         </div>
       </header>
@@ -277,35 +288,39 @@ export default function PortfolioPage() {
             </p>
 
             <div className="flex flex-wrap items-center gap-3 pt-2">
-              <Button size="lg" asChild className="bg-white text-zinc-950 hover:bg-zinc-200">
-                <a href="#projects">View Projects</a>
-              </Button>
-              <Button
-                size="lg"
-                variant="outline"
-                asChild
-                className="border-zinc-800 bg-zinc-900/50 text-zinc-200 hover:bg-zinc-800 hover:text-white"
+              <a
+                href="#projects"
+                className={cn(
+                  buttonVariants({ size: "lg" }),
+                  "bg-white text-zinc-950 hover:bg-zinc-200"
+                )}
               >
-                <a href="https://github.com/DulanKavindu" target="_blank" rel="noreferrer">
-                  <GithubIcon className="mr-2 h-4 w-4" />
-                  GitHub
-                </a>
-              </Button>
-              <Button
-                size="lg"
-                variant="outline"
-                asChild
-                className="border-zinc-800 bg-zinc-900/50 text-zinc-200 hover:bg-zinc-800 hover:text-white"
+                View Projects
+              </a>
+              <a
+                href="https://github.com/DulanKavindu"
+                target="_blank"
+                rel="noreferrer"
+                className={cn(
+                  buttonVariants({ variant: "outline", size: "lg" }),
+                  "border-zinc-800 bg-zinc-900/50 text-zinc-200 hover:bg-zinc-800 hover:text-white"
+                )}
               >
-                <a
-                  href="https://www.linkedin.com/in/kgdk-gunasekara-708a7a408/"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <LinkedinIcon className="mr-2 h-4 w-4" />
-                  LinkedIn
-                </a>
-              </Button>
+                <GithubIcon className="mr-2 h-4 w-4" />
+                GitHub
+              </a>
+              <a
+                href="https://www.linkedin.com/in/kgdk-gunasekara-708a7a408/"
+                target="_blank"
+                rel="noreferrer"
+                className={cn(
+                  buttonVariants({ variant: "outline", size: "lg" }),
+                  "border-zinc-800 bg-zinc-900/50 text-zinc-200 hover:bg-zinc-800 hover:text-white"
+                )}
+              >
+                <LinkedinIcon className="mr-2 h-4 w-4" />
+                LinkedIn
+              </a>
             </div>
 
             <div className="flex items-center gap-2 pt-2 text-sm text-zinc-500">
@@ -468,14 +483,13 @@ export default function PortfolioPage() {
 
                 <CardFooter className="flex items-center justify-between gap-2 pt-2">
                   <Dialog>
-                    <DialogTrigger asChild>
-                      <Button
-                        variant="outline"
-                        size="sm"
-                        className="border-zinc-700 bg-zinc-900 text-zinc-200 hover:bg-zinc-800 hover:text-white"
-                      >
-                        Architecture & Details
-                      </Button>
+                    <DialogTrigger
+                      className={cn(
+                        buttonVariants({ variant: "outline", size: "sm" }),
+                        "border-zinc-700 bg-zinc-900 text-zinc-200 hover:bg-zinc-800 hover:text-white"
+                      )}
+                    >
+                      Architecture & Details
                     </DialogTrigger>
                     <DialogContent className="border-zinc-800 bg-zinc-950 text-zinc-100 sm:max-w-lg">
                       <DialogHeader>
@@ -508,19 +522,31 @@ export default function PortfolioPage() {
                   </Dialog>
 
                   <div className="flex gap-2">
-                    <Button variant="ghost" size="sm" asChild className="text-zinc-300 hover:text-white">
-                      <a href={project.githubUrl} target="_blank" rel="noreferrer">
-                        <GithubIcon className="mr-1.5 h-4 w-4" />
-                        Code
-                      </a>
-                    </Button>
+                    <a
+                      href={project.githubUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className={cn(
+                        buttonVariants({ variant: "ghost", size: "sm" }),
+                        "text-zinc-300 hover:text-white"
+                      )}
+                    >
+                      <GithubIcon className="mr-1.5 h-4 w-4" />
+                      Code
+                    </a>
                     {project.liveUrl && (
-                      <Button variant="ghost" size="sm" asChild className="text-zinc-300 hover:text-white">
-                        <a href={project.liveUrl} target="_blank" rel="noreferrer">
-                          <ExternalLink className="mr-1.5 h-4 w-4" />
-                          Live
-                        </a>
-                      </Button>
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className={cn(
+                          buttonVariants({ variant: "ghost", size: "sm" }),
+                          "text-zinc-300 hover:text-white"
+                        )}
+                      >
+                        <ExternalLink className="mr-1.5 h-4 w-4" />
+                        Live
+                      </a>
                     )}
                   </div>
                 </CardFooter>
